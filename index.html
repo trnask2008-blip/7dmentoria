@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Operação IA 7D — Site, Modelo e Oferta</title>
+<meta name="description" content="Monte sua primeira operação digital com IA, do planejamento da oferta à leitura das métricas. Sete missões pelo celular ou PC.">
+<script>
+// CONFIGURAÇÃO — substitua os marcadores mantendo as aspas. Use URLs https completas.
+const config={
+  checkout67:"[CHECKOUT_67]",
+  checkout97:"[CHECKOUT_97]",
+  checkoutMentoria:"[CHECKOUT_MENTORIA]",
+  video:"[LINK_VSL]",
+  garantia:"[GARANTIA: inserir condições, prazo e procedimento]",
+  suporte:"[LINK_SUPORTE]",
+  dominio:"[DOMINIO_URL_DA_PAGINA]"
+}
+</script>
+<style>
+*{box-sizing:border-box}
+:root{--g:#54a8ff;--y:#81caff;--line:#202d42;--muted:#b3c1d7;color-scheme:dark}
+body{margin:0;background:#030406;color:#f6f9ff;font:16px/1.55 system-ui,sans-serif}
+main,header,footer{width:min(1110px,90%);margin:auto}
+header,footer,nav,.row{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+header{padding:20px 0}
+a{color:inherit;text-underline-offset:4px}
+nav a,.logo{text-decoration:none;font-size:14px;font-weight:700}
+nav a:first-child{display:none}
+.logo{letter-spacing:-.4px;display:flex;align-items:center;gap:5px}
+.logo:before{content:"";width:23px;height:22px;transform:skew(-23deg);background:linear-gradient(90deg,var(--g) 25%,transparent 25% 37%,var(--g) 37% 62%,transparent 62% 74%,var(--y) 74%);margin-right:7px}
+b,em,nav a:last-child,summary:after{color:var(--g);font-style:normal}
+section,footer{border-top:1px solid var(--line);padding:clamp(48px,7vw,90px) 0}
+.hero,.split,.grid{display:grid;gap:18px;align-items:center}
+.hero{padding-top:44px;background:radial-gradient(ellipse at 75% 65%,#094cbd44,transparent 58%)}
+small,.tag{font:700 12px/1.6 monospace;letter-spacing:1.3px;color:var(--y);text-transform:uppercase}
+h1,h2,h3,p{margin:0}
+h1,h2{letter-spacing:-.055em;line-height:1.04;text-wrap:balance;margin:16px 0 24px}
+h1{font-size:clamp(38px,6vw,72px)}
+h2{font-size:clamp(32px,4vw,50px)}
+h3{font-size:21px;letter-spacing:-.035em}
+p,footer{color:var(--muted);max-width:66ch}
+.hero p{font-size:18px}
+.btn{display:block;text-align:center;background:var(--g);padding:16px 12px;color:#020b19;border-radius:9px;text-decoration:none;font-weight:750;margin-top:24px;font-size:15px}
+.btn:hover{background:#98ceff}
+.btn:after{content:" ↗"}
+.hero .btn:after,.end .btn:after{content:" ↓"}
+.note{font-size:14px!important;margin-top:14px}
+figure{margin:0 auto;width:min(100%,465px);background-image:radial-gradient(#233956 1px,transparent 1px);background-size:19px 19px;mask-image:radial-gradient(ellipse,black 62%,transparent 76%)}
+svg{display:block;width:100%}
+.grid{align-items:stretch;margin-top:32px;gap:12px}
+article,.panel,aside{background:#0b1019;border:1px solid var(--line);border-radius:16px;padding:24px}
+article h3{margin:12px 0 6px}
+article p{font-size:15px}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;display:flex;gap:14px;align-items:center;padding:20px 0;font-weight:650}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";margin-left:auto;font-size:22px}
+details[open] summary:after{content:"−"}
+details p{padding-bottom:20px}
+summary small{flex-shrink:0}
+.panel div{padding:14px 0;border-bottom:1px solid var(--line);display:flex;gap:16px}
+.panel div:last-child{border:0}
+aside{border-color:#23487d;background:#09152b;margin:24px 0;color:#d4e6ff}
+aside strong{color:var(--y)}
+table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:clamp(12px,2vw,16px)}
+td,th{padding:14px 2px;border-bottom:1px solid var(--line);text-align:center}
+th:first-child{text-align:left;width:39%;font-weight:500}
+td{color:var(--g);font-weight:700}
+td:nth-child(3),thead th:nth-child(3){background:#0d2346}
+td.no{color:#99abc5;font-weight:400}
+.price{font-size:38px;letter-spacing:-2px;font-weight:750}
+.plan{display:flex;flex-direction:column}
+.plan p{margin:12px 0 24px}
+.plan .btn{margin-top:auto}
+.plan:not(.focus) .btn{background:transparent;border:1px solid #526787;color:white}
+.plan:not(.focus) .btn:hover{border-color:var(--g)}
+.focus{border-color:var(--g);background:linear-gradient(#103872,#0b1019)}
+.end{text-align:center;background:radial-gradient(ellipse at bottom,#082659,transparent 72%)}
+.end p,.end a{margin-inline:auto}
+footer{padding:30px 0;font-size:14px}
+[hidden]{display:none!important}
+@media(min-width:800px){
+.hero,.split{grid-template-columns:1.24fr 1fr;gap:5%}
+nav a:first-child{display:inline;margin-right:24px}
+.grid{grid-template-columns:repeat(3,1fr)}
+.hero .btn,.end .btn{width:fit-content;padding-inline:26px}
+.split{align-items:start}
+}
+.mentoria{border-color:#386fcc;background:radial-gradient(ellipse at top right,#12366a,transparent 65%),#090f1c}
+.oferta{display:flex;align-items:center;flex-wrap:wrap;gap:8px 12px;color:#c7d3e8;font-size:15px;margin:12px 0 6px}
+.oferta strong{background:var(--y);color:#031129;padding:4px 10px;border-radius:20px;font-size:13px;font-weight:850}
+.mentoria .price{display:flex;align-items:baseline;gap:8px;font-size:clamp(32px,4vw,42px);line-height:1.22}
+.mentoria .price span{font-size:16px;font-weight:500;letter-spacing:0;color:var(--muted)}
+.mentoria .btn:last-of-type{border-color:var(--y);color:var(--y)}
+.mentoria .btn:last-of-type:hover{background:var(--y);color:#020a16}
+.mentoria .price{color:var(--y);font-size:clamp(38px,4vw,52px);font-weight:850}
+.oferta strong{font-size:15px;padding:5px 12px}
+.economia{font-size:14px;color:var(--g);font-weight:650;margin:4px 0 6px}
+@media(max-width:960px){.mentoria .price{font-size:32px;white-space:nowrap;flex-wrap:wrap}}</style>
+</head>
+<body>
+<header><a class="logo" href="#">OPERAÇÃO <b>IA 7D</b></a><nav><a href="#dias">As 7 missões</a><a href="#planos">Ver planos ↓</a></nav></header>
+<main>
+<section class="hero">
+<div><small>Do Direct à sua própria operação</small>
+<h1>Do zero à sua operação com IA no ar <em>em 7 dias.</em></h1>
+<p>Escolha a oferta, publique a página e crie uma modelo virtual identificada como IA. Deixe 7 conteúdos prontos, ative a captação pelo Instagram e Direct e use as métricas para ajustar. Pelo celular ou PC, sem programar.</p>
+<a class="btn" href="#planos">Quero tirar minha operação do zero</a>
+<p class="note">A partir de R$ 67,90 pelo ebook. Escolha se quer avançar por conta própria, tirar dúvidas ou ter acompanhamento individual.</p>
+<p class="note" hidden><a id="video">▶ Assistir à apresentação</a></p></div>
+<figure aria-hidden="true">
+<svg viewBox="0 0 440 440" fill="none">
+<defs><radialGradient id="glow"><stop stop-color="#144bb5"/><stop offset="1" stop-color="#071329"/></radialGradient>
+<linearGradient id="arc"><stop stop-color="#2474ff"/><stop offset="1" stop-color="#81dbff"/></linearGradient></defs>
+<g stroke="#315383"><circle cx="220" cy="220" r="195" stroke-dasharray="2 9"/><circle cx="220" cy="220" r="167"/><circle cx="220" cy="220" r="144" fill="url(#glow)"/></g>
+<circle cx="220" cy="220" r="167" stroke="url(#arc)" stroke-width="11" pathLength="700" stroke-dasharray="96 4" transform="rotate(-89 220 220)"/>
+<circle cx="220" cy="220" r="134" stroke="#67baff" stroke-width="6" stroke-dasharray="1 7"/>
+<g text-anchor="middle" font-family="monospace" font-size="13" letter-spacing="3" fill="#b9dfff"><text x="220" y="149">OPERAÇÃO IA</text><text x="220" y="304">MISSÕES / 07</text></g>
+<text x="212" y="268" text-anchor="middle" fill="white" font-family="Arial" font-size="134" font-weight="900" letter-spacing="-10">7D</text>
+</svg></figure></section>
+<section><small>01 / O método</small><h2>Você comentou “IA”. Agora monte esse caminho.</h2>
+<p>Cansou de brincar com IA, testar ferramentas e terminar sem nada que capte clientes? O vídeo trouxe você ao Direct. O checklist trouxe você até aqui. Agora é sua vez de ligar as seis peças.</p>
+<div class="grid">
+<article><small>01 →</small><h3>Oferta</h3><p>Defina quem você quer alcançar. Em uma frase, diga o que você oferece e qual problema resolve.</p></article>
+<article><small>02 →</small><h3>Página</h3><p>Explique o que a pessoa recebe, quanto custa e como comprar. Teste o caminho até o pagamento.</p></article>
+<article><small>03 →</small><h3>Modelo virtual</h3><p>Defina rosto, voz e estilo para manter a personagem consistente. Identifique-a como gerada por IA.</p></article>
+<article><small>04 →</small><h3>Conteúdo</h3><p>Transforme dúvidas do público em vídeos curtos. Abra com uma demonstração e feche com um convite.</p></article>
+<article><small>05 →</small><h3>Captação</h3><p>Convide a pessoa a comentar uma palavra-chave. Entregue o checklist gratuito e o link da página pelo Direct.</p></article>
+<article><small>06 ↺</small><h3>Métricas</h3><p>Seu vídeo recebe comentários, mas o link tem poucos cliques? Revise o convite no Direct e compare os números.</p></article>
+</div></section>
+<section class="split" id="dias"><div><small>02 / Roteiro de execução</small><h2>Sete dias. Uma entrega por dia.</h2><p>Abra a missão do dia, execute e confira o que ficou pronto. Ao final, teste o caminho completo, do comentário no Instagram ao clique na oferta.</p></div>
+<div><details open><summary><small>Dia 01</small>Escolha o nicho e a oferta</summary><p>Defina o público, o produto e o benefício. Estude como outras ofertas explicam o problema e escreva uma proposta própria, sem copiar textos, imagens, marcas ou criativos.</p></details>
+<details><summary><small>Dia 02</small>Prepare a execução com IA</summary><p>Reúna o público, o problema e a oferta em uma instrução para a IA. Teste primeiro o título da página e ajuste a mensagem antes de escrever o restante.</p></details>
+<details><summary><small>Dia 03</small>Publique a página</summary><p>Escreva o título, apresente os benefícios, responda às dúvidas e conecte o checkout. Abra a página no celular e teste os botões.</p></details>
+<details><summary><small>Dia 04</small>Crie a modelo virtual</summary><p>Registre as características da personagem e crie uma imagem de referência original. Use a identificação “Modelo virtual criada com IA”. Não use a imagem de pessoas reais sem autorização.</p></details>
+<details><summary><small>Dia 05</small>Prepare 7 conteúdos</summary><p>Crie sete roteiros com uma demonstração, uma explicação curta e um convite para comentar. Prepare os conteúdos para publicação.</p></details>
+<details><summary><small>Dia 06</small>Ligue o Instagram à página</summary><p>Publique o primeiro vídeo e fixe o convite “Comenta IA”. Teste a captação com outra conta. Confira se o checklist e o link chegam pelo Direct e se a página abre no celular.</p></details>
+<details><summary><small>Dia 07</small>Leia os primeiros sinais</summary><p>Registre visualizações, retenção, comentários, conversas, cliques e acessos ao checkout. Se há comentários e poucos cliques, revise a mensagem do Direct. Se ainda faltam dados, continue medindo.</p></details></div></section>
+<section class="split"><div><small>03 / Plataforma · R$ 97,90 e R$ 599,99</small><h2>Travou? Saiba qual é o próximo passo.</h2><p>Nos planos com apoio, entre na área de membros do serviço de pagamento. O app reúne todos os ensinamentos do Operação IA 7D por missão, o ebook e o atendimento para dúvidas.</p></div>
+<div class="panel"><div><b>01</b> Acompanhe as aulas curtas de tela e aplique cada etapa no seu projeto.</div><div><b>02</b> Adapte os prompts e modelos ao seu público e à sua oferta.</div><div><b>03</b> Ficou em dúvida? Mostre onde parou e pergunte o que precisa ajustar para seguir.</div></div></section>
+<section id="planos"><small>04 / Escolha seu plano</small><h2>Se travar, como você quer avançar?</h2>
+<aside><strong>Ferramentas externas</strong><br>Ferramentas externas para criar a página e a modelo virtual podem ter custo próprio. Confira as condições antes de usar. Esses custos ficam fora dos três planos.</aside>
+<table aria-label="O que cada plano inclui"><thead><tr><th scope="col">O que inclui</th><th>R$ 67,90</th><th>R$ 97,90</th><th>R$ 599,99</th></tr></thead><tbody>
+<tr><th scope="row">Ebook / playbook</th><td>Sim</td><td>Sim</td><td>Sim</td></tr>
+<tr><th scope="row">App com todos os ensinamentos</th><td class="no">Não</td><td>Sim</td><td>Sim</td></tr>
+<tr><th scope="row">Atendimento para dúvidas</th><td class="no">Não</td><td>Sim</td><td>Sim</td></tr>
+<tr><th scope="row">Mentoria individual com calls</th><td class="no">Não</td><td class="no">Não</td><td>Sim</td></tr>
+<tr><th scope="row">Construção ou revisão do funil</th><td class="no">Não</td><td class="no">Não</td><td>Sim</td></tr>
+<tr><th scope="row">Curadoria e apoio na Hotmart</th><td class="no">Não</td><td class="no">Não</td><td>Sim</td></tr>
+</tbody></table>
+<div class="grid">
+<article class="plan "><small>Plano 01</small><h3>Ebook</h3><div class="price">R$ 67,90</div><p>Receba só o ebook com o passo a passo dos 7 dias. Se travar, volte à missão no playbook e siga por conta própria. Sem app, plataforma ou atendimento.</p><a class="btn" id="checkout67">Quero começar pelo ebook</a></article>
+<article class="plan focus"><small>Plano 02</small><h3>Plataforma + apoio</h3><div class="price">R$ 97,90</div><p>Siga todos os ensinamentos no app e consulte o ebook enquanto monta sua operação. Travou em uma etapa? Tire sua dúvida no atendimento e retome de onde parou.</p><a class="btn" id="checkout97">Quero avançar com apoio</a></article>
+<article class="plan mentoria"><small>Plano 03</small><h3>Mentoria individual</h3><div class="oferta"><span>De <s>R$ 1.199,98</s></span><strong>50% OFF</strong></div><div class="price"><span>Por</span> R$ 599,99</div><div class="economia">Você economiza R$ 599,99</div><p>Tudo do plano de R$ 97,90 e acompanhamento individual do zero. Em calls, construímos ou revisamos seu funil de vendas. Inclui curadoria e modelagem ética de ofertas da Hotmart e apoio nas operações.</p><a class="btn" id="checkoutMentoria">Quero mentoria individual</a></article>
+</div><p class="note">Os sete dias organizam a execução. Não há garantia de vendas ou faturamento.</p></section>
+<section class="split"><div><small>05 / Mentoria individual</small><h2>Vamos montar seu funil juntos</h2></div><div><p>Começando do zero? Na primeira etapa, definimos o que oferecer e para quem. Já tem uma página? Nas calls individuais, revisamos seu vídeo, a conversa no Direct e a página para localizar onde o cliente pode travar.</p><br><p>Na Hotmart, você tem apoio nas operações e na escolha de ofertas validadas ou com sinais de validação. Estudamos como elas apresentam o problema e construímos sua própria proposta. Modelagem ética é isso. Nada de copiar oferta, texto, imagem, marca ou criativo de terceiros.</p></div></section>
+<section class="split"><div><small>06 / FAQ</small><h2>Dúvidas antes de começar?</h2></div><div>
+<details><summary>O que muda de R$ 67,90 para R$ 97,90?</summary><p>Com R$ 67,90, você segue sozinho pelo ebook. Por R$ 97,90, leva também o app com todos os ensinamentos e pode tirar dúvidas durante a execução. Calls individuais ficam na mentoria.</p></details>
+<details><summary>A mentoria de R$ 599,99 inclui o app e o ebook?</summary><p>Sim. Você recebe tudo do plano de R$ 97,90, inclusive o atendimento. E tem acompanhamento individual em calls para montar ou revisar seu funil desde o zero, além do apoio na Hotmart.</p></details>
+<details><summary>Dá para fazer tudo pelo celular?</summary><p>Sim. Pelo celular ou pelo PC, tanto faz. Você pode montar a página, produzir os conteúdos e acompanhar os primeiros números pelo celular.</p></details>
+<details><summary>Preciso saber programar?</summary><p>Não. Você orienta a IA, publica a página e testa o caminho até o checkout sem escrever uma linha de código.</p></details>
+<details><summary>Posso ter custos além do plano?</summary><p>Ferramentas externas podem ter custo próprio. Antes de escolher, confira o que está incluído e se haverá cobrança pelo uso.</p></details>
+<details><summary>Qual plano inclui ajuda na Hotmart?</summary><p>Só a mentoria individual de R$ 599,99. Você conta com curadoria e modelagem ética de ofertas da Hotmart e apoio para executar as operações.</p></details>
+<details><summary>Vou vender em 7 dias?</summary><p>Não há garantia de vendas ou faturamento. Os 7 dias são o roteiro para colocar sua operação no ar, ativar a captação e começar a medir o que precisa de ajuste.</p></details>
+<details><summary>Como funciona a garantia da compra?</summary><p><span id='garantia'></span></p></details>
+</div></section>
+<section class="end"><small>Operação IA 7D</small><h2>Tire o checklist do Direct e coloque sua operação no ar.</h2><p>Comece hoje pela oferta. Siga pelo ebook, tire dúvidas na plataforma ou monte seu funil em calls individuais. Escolha o apoio que vai ajudar você a concluir as sete missões.</p><a class="btn" href="#planos">Escolher meu plano e começar</a></section>
+</main>
+<footer><span>Operação IA 7D · Site, Modelo e Oferta</span><a id="suporte">Contato</a></footer>
+<script>
+const valid=url=>{try{return new URL(url).protocol==='https:'}catch{return false}}
+for(const key of ['checkout67','checkout97','checkoutMentoria','video','suporte']){
+ const el=document.getElementById(key)
+ if(valid(config[key])){
+   el.href=config[key]
+   if(key==='video')el.parentElement.hidden=false
+ }else{
+   el.setAttribute('aria-disabled','true')
+   el.title=config[key]
+   if(key==='suporte')el.textContent=config[key]
+   if(key.startsWith('checkout')) {
+     el.style.cursor='not-allowed'
+     const aviso=document.createElement('p')
+     aviso.className='note'
+     aviso.textContent=config[key]
+     el.after(aviso)
+   }
+ }
+}
+document.querySelector('#garantia').textContent=config.garantia
+if(valid(config.dominio)){
+ const link=document.createElement('link')
+ link.rel='canonical'
+ link.href=config.dominio
+ document.head.append(link)
+}
+</script></body></html>
+
+
+
+
